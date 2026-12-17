@@ -1,0 +1,8 @@
+version,schedule,dataset,width,height,frames,workers,TH,avg_ms,best_ms,run
+seq,-,small_50,320,240,50,1,30,13.252,12.993,1
+omp,static,small_50,320,240,50,1,30,16.262,16.076,1
+omp,static,small_50,320,240,50,2,30,8.441,8.318,1
+omp,"dynamic,256",small_50,320,240,50,1,30,16.499,16.235,1
+omp,"dynamic,256",small_50,320,240,50,2,30,8.188,8.063,1
+mpi,-,small_50,320,240,50,1,30,14.841,12.326,1
+mpi,-,small_50,320,240,50,2,30,7.839,7.432,1
